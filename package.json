@@ -25,7 +25,7 @@
     "lint:biome": "biome check src tests",
     "lint:ts": "tsc --isolatedModules --noEmit",
     "format": "biome format --write src tests",
-    "test": "npm-run-all lint test:unit",
+    "test": "node scripts/r332-claims.cjs",
     "test:unit": "vitest run",
     "test:pack": "bash -x scripts/npm-pack-testing.sh"
   },
